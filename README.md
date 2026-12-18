@@ -6,6 +6,9 @@ The Password Strength Checker is a beginner-friendly Python application that eva
 
 The project was created to practice Python programming, conditional statements, functions, input validation, and graphical user interface development.
 
+# Screenshot
+![Password Strength Checker](screenshot.png) 
+
 ## Features
 
 - Checks whether a password contains at least 12 characters.
